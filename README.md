@@ -4,6 +4,11 @@
 
 ## Objetivo
 Simular a rotina de um projeto real em equipe, testando:
+
+## Pré-requisitos
+* Conta ativa no GitHub
+* Navegador moderno para acesso ao GitHub.dev
+
 - [x] Criação de repositório público
 - [x] Edição de documentação com GitHub.dev
 - [ ] Adição de colaboradores
